@@ -1,0 +1,41 @@
+{
+  "slots_ist": ["18:30", "21:00"],
+  "banned_hashtags": ["#viral", "#fyp", "#foryou", "#foryoupage", "#explore", "#explorepage", "#trending", "#reels", "#reelsinstagram", "#viralreels", "#instagood", "#instadaily", "#love", "#follow", "#like4like"],
+  "series": {
+    "not-sponsored": {
+      "name": "Not Sponsored",
+      "role": "motion design",
+      "default_format": "reel",
+      "hashtags": ["#motiondesign", "#specad", "#conceptad", "#animation"],
+      "keywords": ["spec ad", "motion design", "concept ad", "ad concept", "brand animation", "creative advertising", "motion graphics", "animated ad"]
+    },
+    "remix": {
+      "name": "Remix",
+      "role": "graphic design",
+      "default_format": "carousel",
+      "hashtags": ["#graphicdesign", "#packagingdesign", "#logodesign", "#posterdesign"],
+      "keywords": ["packaging redesign", "graphic design", "logo redesign", "packaging design", "poster design", "rebrand concept", "brand identity"]
+    },
+    "small-fixes": {
+      "name": "Small Fixes",
+      "role": "product design",
+      "default_format": "reel",
+      "hashtags": ["#productdesign", "#uxdesign", "#uidesign", "#appdesign"],
+      "keywords": ["app redesign", "product design", "ux design", "ui design", "feature concept", "app concept", "product designer"]
+    },
+    "playthings": {
+      "name": "Playthings",
+      "role": "product + creative design",
+      "default_format": "reel",
+      "hashtags": ["#interactivewebsite", "#webdesign", "#creativecoding", "#interactiondesign"],
+      "keywords": ["interactive website", "creative website", "web design", "creative coding", "fun websites", "website design", "interaction design"]
+    },
+    "no-brief": {
+      "name": "No Brief",
+      "role": "creative design",
+      "default_format": "reel",
+      "hashtags": ["#motiondesign", "#animation", "#illustration", "#artdirection"],
+      "keywords": ["motion design", "animated illustration", "short animation", "creative direction", "art direction", "mixed media"]
+    }
+  }
+}
