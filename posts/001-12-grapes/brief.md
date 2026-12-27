@@ -2,7 +2,7 @@
 
 **Series:** Not Sponsored 1 | **Brand:** Blinkit (unofficial concept) | **Format:** reel, 18 seconds, 9:16
 
-**Status:** approved by Shubh on 27 Dec 2026, using last year's Goodluck Grapes pack. Painted so far: [the bowl saves the last grape](art/frame-01-bowl.jpg) and [the three characters](art/characters-preview.jpg).
+**Status:** approved by Shubh on 27 Dec 2026, using last year's Goodluck Grapes pack. Painted so far: [the four main scenes](art/storyboard.jpg), [her and him](art/characters-preview.jpg), [the rider and bag](art/rider.jpg) and [the pack](art/pack-front.jpg).
 
 ## The idea
 
@@ -49,12 +49,12 @@ The pack has to be readable at 3-5 s, so the ending feels earned.
 ## Blinkit details, matched to real photos
 
 - **Grapes pack:** a white card sleeve that slides over a clear plastic tray of big green grapes. "NEW YEAR" in blue, "GOODLUCK GRAPES" in chunky white letters with a black shadow, a gold picture frame full of party grapes on a grey and white checked floor, then "Pack of 12 grapes and a few extra for good luck" with a pink heart. Reference: https://www.instagram.com/p/DS7OVKLEsli/
-- **Bag:** brown kraft paper, flat paper handle, "blinkit" in black with a green "it", "India's Last Minute App" underneath, a strip of small line drawings of groceries along the bottom.
-- **Rider:** yellow long-sleeve top with a half zip, a thin white stripe across the chest, "blinkit" running down one side in black and green. Black helmet with a clear visor, big square yellow delivery backpack.
+- **Bag:** tall brown kraft paper, about three quarters as wide as it is high. Two flat paper handles, square at the corners. A fold across the front. "blinkit" in black with a green "it" sits just above the fold, a little over half the bag's width, with "India's Last Minute App" underneath. Two rows of small grocery line drawings along the bottom. Built by [make_bag_print.py](art/make_bag_print.py).
+- **Rider:** yellow long-sleeve top with a half zip, a thin white stripe across the chest, "blinkit" running up one side in black and green, as on the real top. Black helmet with a clear visor, big square yellow delivery backpack.
 - **Leave off:** "Delivery in minutes" on the shirt, and any "10 minutes". Blinkit dropped that claim in January 2026: https://www.thenewsminute.com/news/blinkit-drops-10-minute-delivery-offer-other-platforms-to-follow-suit
 - **Logo:** the real one, from Blinkit's own press page: https://blinkit.com/press. Never generated, never redrawn. It goes on the bag, the rider and the order screen.
 - **Logo colours:** use the official SVG files as they are (yellow #F8CB46, green #238441, black #231F20). Their written guide lists a slightly different green and black.
-- **Logo rules from their brand guide:** leave space around it. Don't warp, skew, outline, shadow or recolour it.
+- **Logo rules from their brand guide:** leave space around it. Don't warp, skew, rotate, outline, shadow or recolour it. The one exception is the rider's top, where the real uniform has it sideways.
 - The bag print and the pack lettering are placed by hand too.
 
 ## Care
@@ -79,9 +79,10 @@ Four painted backgrounds: the party, the order, under the table, and the close-u
 
 1. The bowl frame. Done. This is the look to match.
 2. Her, him and the rider as references. Done.
-3. The other three paintings.
-4. Rough timing with sound and still frames.
-5. Animation, sound, text, export.
+3. The party, the order and the ending. Done.
+4. The grape spill: the shoes, and the flat grape sliding back to her.
+5. Rough timing with sound and still frames.
+6. Animation, sound, text, export.
 
 **If time runs out:** cut the loafers. Keep the flat grape, the bowl and the extras.
 

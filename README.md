@@ -10,7 +10,7 @@ Every project we make goes in this repo.
 
 | # | Project | What it is | Status |
 |---|---|---|---|
-| 001 | [A Few Extra](posts/001-12-grapes/) | New Year love story reel, an unofficial Blinkit concept | First frame and characters painted |
+| 001 | [A Few Extra](posts/001-12-grapes/) | New Year love story reel, an unofficial Blinkit concept | Four main scenes painted, animation next |
 
 ## Where things are
 
