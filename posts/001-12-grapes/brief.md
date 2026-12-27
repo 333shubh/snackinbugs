@@ -1,94 +1,93 @@
-# 001 Next Year, Delivered
+# 001 A Few Extra
 
-**Series:** Not Sponsored 1 | **Brand:** Blinkit (unofficial concept) | **Format:** reel, about 20 seconds, 9:16
+**Series:** Not Sponsored 1 | **Brand:** Blinkit (unofficial concept) | **Format:** reel, 18 seconds, 9:16
 
-**Status:** current direction, written 27 Dec 2026. No final artwork yet. The July frame comes first.
+**Status:** approved by Shubh on 27 Dec 2026, using last year's Goodluck Grapes pack. The first frame is painted as a small preview: [the bowl saves the last grape](art/frame-01-bowl-preview.png).
 
 ## The idea
 
-Each grape is one month of your year. She eats all 12 in the last second before midnight, and walks through her whole next year before it starts.
+Her lucky grapes escape under the table, and the guy who saves the last one forgot his own.
 
-- **The obvious way to show this:** people under a table, or a rider racing the clock.
-- **Our way:** the grapes stop time. The other side of the tablecloth opens onto a frozen city.
-- **Who would someone send this to, and why:** a friend, with "which month is yours?"
-- **Why Blinkit matters:** she forgot the grapes, they bring them, and she carries the bag through the whole year. It also delivers the last laugh.
-- **Why now:** New Year's Eve, and grape orders jump in the last hours of the year.
-
-## The look
-
-- **Style:** flat, inky gouache like a mid-century European picture book. Two or three tones per object, chalky paint, dry brush edges, big quiet areas. No outlines, no soft glow, no cosy orange light.
-- **The place:** South Mumbai as a dream. A grand Art Deco flat, then the curve of Marine Drive, rounded buildings, dark blue palms.
-- **Palette:** navy, ultramarine, dusty rose, cream, plum.
-- **Colour rule:** yellow is only for the Blinkit rider and app. Green is only for the grapes and the "it" in the Blinkit logo. The bag is brown. Champagne is pink.
-- **Skip:** fireworks, year numbers, run-down buildings, rows of little windows.
+- **The obvious way to show this:** someone eating grapes under a table, or a rider racing the clock.
+- **Our way:** a tiny romantic comedy told through shoes.
+- **Who would someone send this to, and why:** a crush, a partner, or the friend who'll be under a table at midnight.
+- **Why Blinkit matters:** their pack really said "Pack of 12 grapes and a few extra for good luck". The extras are what let her share.
+- **Why now:** New Year's Eve, when people order grapes at the last minute.
 
 ## The shots
 
 | Time | What we see | What we hear |
 |---|---|---|
-| 0-2.5 s | Under a table, party shoes all around. She turns her bowl upside down. Empty. Text: "12 grapes. 12 months. she forgot the grapes." | Party, muffled |
-| 2.5-5 s | She orders on Blinkit. The tablecloth lifts, and the rider hands in the bag with a thumbs-up | Tap, paper bag |
-| 5-6.5 s | First bite. The party freezes: champagne in mid-air, a couple a breath from kissing | One crunch. Silence |
-| 6.5-8 s | She crawls out of the other side of the cloth, bag in hand. She's on Marine Drive, and all of Mumbai is standing still | Bare footsteps |
-| 8-9.5 s | **March:** pink colour powder hangs in the air. She walks through it | Crunch |
-| 9.5-11.5 s | **July:** she parts the frozen rain like a bead curtain, under a giant wave standing over the road | Crunch, glass beads |
-| 11.5-13 s | **September:** she holds up the keys to her first flat | Crunch, keys |
-| 13-14.5 s | **November:** a stray cat starts following her | Crunch, small meow |
-| 14.5-16.5 s | Back under the cloth. Last grape. The champagne lands, the couple kisses | Crunch, then the whole party at once |
-| 16.5-19 s | She climbs out with wet hair, pink powder on her cheek, keys in hand. Everyone stares. The cat pops its head out of the Blinkit bag. Subtitle: "hmpfy nyoo yeeer." | Silence, one mumble |
-| 19-20.5 s | End line, with the bag and the cat | Purring |
+| 0-3 s | A gorgeous party. She checks her bowl, and it's empty. Text: "12 grapes under the table = you find love." | Party jazz, a small clink |
+| 3-5 s | She orders on Blinkit. The rider lifts the tablecloth and hands her the brown bag. She pulls out the Goodluck Grapes pack | Two taps, paper rustle |
+| 5-8 s | Under the table, the tray slips and the grapes spill. They roll towards everyone's shoes. She dives after them | Little rolling clicks, like marbles |
+| 8-11 s | Shiny loafers flick one away. Gold heels squash another, and it slides back to her, flat as a coin. She stares at it | Flick. Squish. Skrrt |
+| 11-13 s | One good grape left. A heel is coming down on it. An empty bowl drops over it just in time. We see a hand and mismatched socks, no face | Music drops out. A soft "tok" |
+| 13-18 s | He ducks down, and we see him for the first time. His bowl is empty too. She looks at the words on the pack and tilts it. Extra grapes tumble into his bowl. She feeds him the first one. Midnight | Music comes back warm, one chime, a shared laugh |
 
-Quick bites between the four big months cover the other eight.
+**End line:** "12 for luck. a few extra for love." Small, underneath: "unofficial concept".
 
-**End line:** "next year, delivered."
+**Cover:** the bowl over the last grape, with the gold heel just above it.
 
-**Cover:** July. She parts the frozen rain on Marine Drive, Blinkit bag in hand.
+The pack has to be readable at 3-5 s, so the ending feels earned.
+
+## The look
+
+- **Style:** flat, inky gouache like a mid-century European picture book. Two or three tones per object, chalky paint, dry brush edges, big quiet areas. No outlines, no soft glow, no cosy orange light.
+- **The place:** a grand South Mumbai Art Deco flat, seen mostly from the floor.
+- **Palette:** navy, ultramarine, dusty rose, cream, plum.
+- **Colour rule:** green belongs to the grapes and the "it" in the Blinkit logo. Yellow belongs to the rider and the app. The gold heels stay a dull, dark gold. The pack art is the one place with every colour.
+- **Skip:** fireworks, year numbers, countdowns, faces on the real grapes.
 
 ## The people
 
-- **Her:** mid-twenties. Plum evening dress at the party. Each month changes her outfit, never her face, hair shape or walk. Curious and calm, not amazed.
-- **The rider:** an adult, dressed like the real ones. Ordinary and friendly, never rushing.
-- **The cat:** grey, scruffy, unimpressed.
-- **The couple and the guests.** One painting.
-
-Her wishes are her own: an adventure, a home, a cat. No boyfriend appears by magic.
+- **Her:** mid-twenties, plum evening dress. Determined and slightly fed up. She makes the final move.
+- **Him:** mid-twenties, mismatched socks, one dusty rose and one ultramarine. Shy. We don't see his face until 13 s.
+- **The rider:** an adult, dressed like the real ones. Friendly, never rushing. Not the love interest.
+- **Everyone else:** just shoes.
 
 ## Blinkit details, matched to real photos
 
+- **Grapes pack:** a white card sleeve that slides over a clear plastic tray of big green grapes. "NEW YEAR" in blue, "GOODLUCK GRAPES" in chunky white letters with a black shadow, a gold picture frame full of party grapes on a grey and white checked floor, then "Pack of 12 grapes and a few extra for good luck" with a pink heart. Reference: https://www.instagram.com/p/DS7OVKLEsli/
 - **Bag:** brown kraft paper, flat paper handle, "blinkit" in black with a green "it", "India's Last Minute App" underneath, a strip of small line drawings of groceries along the bottom.
 - **Rider:** yellow long-sleeve top with a half zip, a thin white stripe across the chest, "blinkit" running down one side in black and green. Black helmet with a clear visor, big square yellow delivery backpack.
 - **Leave off:** "Delivery in minutes" on the shirt, and any "10 minutes". Blinkit dropped that claim in January 2026: https://www.thenewsminute.com/news/blinkit-drops-10-minute-delivery-offer-other-platforms-to-follow-suit
-- The logo and the bag print are placed by hand, never generated.
-
-## Why we can finish it
-
-The frozen city is a set of still paintings with a slow camera move. Real animation is only needed for her walk, the things she touches, the cat, and the party coming back to life.
+- **Logo:** the real one, from Blinkit's own press page: https://blinkit.com/press. Never generated, never redrawn. It goes on the bag, the rider and the order screen.
+- **Logo colours from their brand guide:** yellow #F8CB46, green #318616, black #1F1F1F.
+- **Logo rules from their brand guide:** leave space around it. Don't warp, skew, outline, shadow or recolour it.
+- The bag print and the pack lettering are placed by hand too.
 
 ## Care
 
-- Never claim it's hand-drawn. The caption says it was made with AI tools.
-- *Notting Hill* has a famous walk through the seasons. Ours has to win on the frozen city and the bites.
-- She walks on the pavement, never in front of traffic.
+- Harsh Namdeo made the pack art with Blinkit's team. Repaint it in our style, never paste their file in, and credit @harshnamdeo_ in the caption.
+- The pack is from last New Year. Don't say it's on sale now.
+- Their real logo makes this look official, so "unofficial concept" stays in the caption and on the last frame.
+- Never claim the film is hand-drawn. The caption says it was made with AI tools.
+- They eat the clean extras from the pack, never a grape off the floor.
+
+## Why we can finish it
+
+Four painted backgrounds: the party, the order, under the table, and the close-up of the two of them. Only a few things move: her hand, four hero grapes, two pairs of shoes, his bowl and hand, the pack, and their faces.
 
 ## How we keep it from looking like AI
 
-1. **Her face changing between outfits.** This is the biggest risk. Paint her once as a reference and build every outfit on that.
-2. **Rain and powder turning to mush.** Paint them as separate layers and place them by hand.
-3. **Grapes multiplying.** They're separate pieces, moved by hand.
+1. **Hands and shoes going wrong.** Check every finger, heel and matching pair.
+2. **Grapes multiplying.** They're separate pieces, moved by hand.
+3. **Her face changing.** Paint her once as a reference and build every shot on that.
 
 ## Order of work
 
-1. The July frame. If it doesn't look like an artist painted it, change the style first.
-2. Her, the rider and the cat as references.
-3. The other paintings.
+1. The bowl frame. Done as a preview. This is the look to match.
+2. Her, him and the rider as references.
+3. The other three paintings.
 4. Rough timing with sound and still frames.
 5. Animation, sound, text, export.
 
-**If time runs out:** cut September. Keep the first bite, July, and the cat in the bag.
+**If time runs out:** cut the loafers. Keep the flat grape, the bowl and the extras.
 
 ## Made from this idea
 
 - [ ] Main reel
-- [ ] Carousel: the months of her year, "which one is yours?"
+- [ ] Carousel: which shoes are you?
 - [ ] Making-of or split screen
 - [ ] Stories

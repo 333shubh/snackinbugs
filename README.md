@@ -10,7 +10,7 @@ Every project we make goes in this repo.
 
 | # | Project | What it is | Status |
 |---|---|---|---|
-| 001 | [Next Year, Delivered](posts/001-12-grapes/) | New Year reel, an unofficial Blinkit concept | Story written, artwork next |
+| 001 | [A Few Extra](posts/001-12-grapes/) | New Year love story reel, an unofficial Blinkit concept | First frame painted |
 
 ## Where things are
 
