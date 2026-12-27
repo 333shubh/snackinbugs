@@ -6,9 +6,13 @@ An 18-second painted reel for New Year's Eve. An unofficial concept ad for Blink
 
 **End line:** "12 for luck. a few extra for love."
 
-**Where it stands (27 Dec 2026):** story approved, first frame painted as a small preview.
+**Where it stands (27 Dec 2026):** story approved, first frame and characters painted. Three scenes to go.
 
-![A gold heel about to land on a cream bowl that has just covered a green grape](art/frame-01-bowl-preview.png)
+![A gold heel about to land on a cream bowl that has just covered a green grape](art/frame-01-bowl.jpg)
+
+![Her in a plum dress checking an empty bowl, him in mismatched socks holding his, and the delivery rider with a blank paper bag](art/characters-preview.jpg)
+
+The bag and the rider's top are blank because the real logo gets placed on top. Logo files: https://blinkit.com/press
 
 **Planned post date:** Wednesday 30 December 2026, 6:30 pm India time.
 

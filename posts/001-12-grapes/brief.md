@@ -2,7 +2,7 @@
 
 **Series:** Not Sponsored 1 | **Brand:** Blinkit (unofficial concept) | **Format:** reel, 18 seconds, 9:16
 
-**Status:** approved by Shubh on 27 Dec 2026, using last year's Goodluck Grapes pack. The first frame is painted as a small preview: [the bowl saves the last grape](art/frame-01-bowl-preview.png).
+**Status:** approved by Shubh on 27 Dec 2026, using last year's Goodluck Grapes pack. Painted so far: [the bowl saves the last grape](art/frame-01-bowl.jpg) and [the three characters](art/characters-preview.jpg).
 
 ## The idea
 
@@ -53,7 +53,7 @@ The pack has to be readable at 3-5 s, so the ending feels earned.
 - **Rider:** yellow long-sleeve top with a half zip, a thin white stripe across the chest, "blinkit" running down one side in black and green. Black helmet with a clear visor, big square yellow delivery backpack.
 - **Leave off:** "Delivery in minutes" on the shirt, and any "10 minutes". Blinkit dropped that claim in January 2026: https://www.thenewsminute.com/news/blinkit-drops-10-minute-delivery-offer-other-platforms-to-follow-suit
 - **Logo:** the real one, from Blinkit's own press page: https://blinkit.com/press. Never generated, never redrawn. It goes on the bag, the rider and the order screen.
-- **Logo colours from their brand guide:** yellow #F8CB46, green #318616, black #1F1F1F.
+- **Logo colours:** use the official SVG files as they are (yellow #F8CB46, green #238441, black #231F20). Their written guide lists a slightly different green and black.
 - **Logo rules from their brand guide:** leave space around it. Don't warp, skew, outline, shadow or recolour it.
 - The bag print and the pack lettering are placed by hand too.
 
@@ -77,8 +77,8 @@ Four painted backgrounds: the party, the order, under the table, and the close-u
 
 ## Order of work
 
-1. The bowl frame. Done as a preview. This is the look to match.
-2. Her, him and the rider as references.
+1. The bowl frame. Done. This is the look to match.
+2. Her, him and the rider as references. Done.
 3. The other three paintings.
 4. Rough timing with sound and still frames.
 5. Animation, sound, text, export.
