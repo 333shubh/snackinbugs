@@ -4,6 +4,14 @@ Familiar things, remade so they move or you can play with them.
 
 The showcase of one person working as a graphic, product, motion and creative designer.
 
+## Projects
+
+Every project we make goes in this repo.
+
+| # | Project | What it is | Status |
+|---|---|---|---|
+| 001 | [Next Year, Delivered](posts/001-12-grapes/) | New Year reel, an unofficial Blinkit concept | Story written, artwork next |
+
 ## Where things are
 
 | File | What it answers |
@@ -55,7 +63,7 @@ The showcase of one person working as a graphic, product, motion and creative de
 You need Python 3 and nothing else. All commands run from the main folder.
 
 1. Read ACCOUNT.md first, then the `brief.md` of the post you're helping with.
-2. Make a branch, change one post at a time, and open a pull request.
+2. Make a branch, change one post at a time, and open a pull request. New projects also get a short `README.md` in their folder and a line in the Projects table above.
 3. Run `python tools/post.py check <number>` before you call a post ready.
 4. Keep big working files and exported videos out of the repo. `export/` is ignored on purpose.
 
