@@ -10,7 +10,7 @@ Every project we make goes in this repo.
 
 | # | Project | What it is | Status |
 |---|---|---|---|
-| 001 | [A Few Extra](posts/001-12-grapes/) | New Year love story reel, an unofficial Blinkit concept | Four main scenes painted, animation next |
+| 001 | [A Few Extra](posts/001-12-grapes/) | New Year love story reel, an unofficial Blinkit concept | Reel finished ([preview](posts/001-12-grapes/film/preview.mp4)), posting 30 Dec |
 
 ## Where things are
 
@@ -65,6 +65,6 @@ You need Python 3 and nothing else. All commands run from the main folder.
 1. Read ACCOUNT.md first, then the `brief.md` of the post you're helping with.
 2. Make a branch, change one post at a time, and open a pull request. New projects also get a short `README.md` in their folder and a line in the Projects table above.
 3. Run `python tools/post.py check <number>` before you call a post ready.
-4. Keep big working files and exported videos out of the repo. `export/` is ignored on purpose.
+4. Keep big working files and full-size videos out of the repo. `export/` is ignored on purpose. A small preview in the project folder is fine.
 
 This repo may be public. Don't add passwords, private messages or anything you wouldn't post.

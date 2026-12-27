@@ -1,8 +1,8 @@
 # 001 A Few Extra
 
-**Series:** Not Sponsored 1 | **Brand:** Blinkit (unofficial concept) | **Format:** reel, 18 seconds, 9:16
+**Series:** Not Sponsored 1 | **Brand:** Blinkit (unofficial concept) | **Format:** reel, 21.5 seconds, 9:16
 
-**Status:** approved by Shubh on 27 Dec 2026, using last year's Goodluck Grapes pack. Painted so far: [the four main scenes](art/storyboard.jpg), [her and him](art/characters-preview.jpg), [the rider and bag](art/rider.jpg) and [the pack](art/pack-front.jpg).
+**Status:** approved by Shubh on 27 Dec 2026, using last year's Goodluck Grapes pack. Finished the same day: [ten frames](art/storyboard.jpg) and [a small preview](film/preview.mp4).
 
 ## The idea
 
@@ -14,7 +14,26 @@ Her lucky grapes escape under the table, and the guy who saves the last one forg
 - **Why Blinkit matters:** their pack really said "Pack of 12 grapes and a few extra for good luck". The extras are what let her share.
 - **Why now:** New Year's Eve, when people order grapes at the last minute.
 
-## The shots
+## Final timing
+
+Cut to a 120 bpm beat. The order screen was added so the Blinkit app is really on show.
+
+| Time | Shot |
+|---|---|
+| 0-3 | The party and the empty bowl. One bare stem falls out |
+| 3-4 | Under the table, she opens Blinkit |
+| 4-6 | The app: grapes, ADD, View cart |
+| 6-7.5 | The rider lifts the tablecloth |
+| 7.5-9.5 | The pack comes out of the bag |
+| 9.5-11.5 | The spill. A gold heel squashes one |
+| 11.5-13.5 | The flat grape slides back. She blinks |
+| 13.5-15.5 | The bowl saves the last grape |
+| 15.5-18 | The extras tumble into his bowl |
+| 18-21.5 | She feeds him one. End line |
+
+The loafers no longer flick a grape. There wasn't room for two shoe jokes.
+
+## The shots as first planned
 
 | Time | What we see | What we hear |
 |---|---|---|
@@ -80,15 +99,15 @@ Four painted backgrounds: the party, the order, under the table, and the close-u
 1. The bowl frame. Done. This is the look to match.
 2. Her, him and the rider as references. Done.
 3. The party, the order and the ending. Done.
-4. The grape spill: the shoes, and the flat grape sliding back to her.
-5. Rough timing with sound and still frames.
-6. Animation, sound, text, export.
+4. The grape spill: the shoes, and the flat grape sliding back to her. Done.
+5. The order screen. Done.
+6. Animation, sound, text, export. Done.
 
 **If time runs out:** cut the loafers. Keep the flat grape, the bowl and the extras.
 
 ## Made from this idea
 
-- [ ] Main reel
+- [x] Main reel
 - [ ] Carousel: which shoes are you?
 - [ ] Making-of or split screen
 - [ ] Stories
