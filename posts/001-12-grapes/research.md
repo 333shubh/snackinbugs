@@ -67,12 +67,23 @@ Played on 27 Dec. These set the look of the city and the scene. Blinkit only bri
 
 Commenters on the Zara and Porsche films praise them for being handmade, and some worry about AI. So we never claim ours is hand-drawn.
 
+## Second round, after the first concept was dropped (27 Dec)
+
+- Each grape stands for a month, and you must finish all 12 for the luck to work: https://www.socialsamosa.com/topical-spot/grapes-trend-quick-commerce-marketing-opportunity-10966186
+- Last year Instamart did a "grape man" with bodyguards, and Blinkit did a reel with JioHotstar. I found no painted or animated film.
+- Someone climbs 236 steps every day to wind Mumbai's Rajabai Clock Tower by hand: https://thebetterindia.com/culture/history/mumbai-rajabai-clock-tower-heritage-history-runs-without-electricity-mahendra-prasad-gupta-10557652
+- Closest existing film: Guinness "Clock", 2013, a town clock that speeds up, rewinds and pauses time: https://www.fastcompany.com/1682285/behind-guinness-latest-big-production-clock
+- ChatGPT's useful note: the rider must arrive before time stops. Otherwise the rider turns into a superhero.
+
 ## Where this leads
 
-1. **Everyone's under the sea.** Chosen direction, see brief.md. It started as a snowy city on a tablecloth. Mumbai has no snow, so the sea became the cloth.
-2. **The empty party.** A decorated room with nobody in it, until hands come out from under the tablecloths.
-3. **12 matchbox labels.** Dropped. Shubh wants the city and scene in the style of the brand ads, not an Indian look.
+1. **Next Year, Delivered.** The current direction, see brief.md. It grew out of "Midnight Is Waiting", where a clock keeper stops midnight to eat his grapes. Shubh wanted a young woman's story and no tower. A version with a party host and a record player felt too small, so the grapes now stop time and she gets the whole city.
+2. **The Thing Under the Table.** A monster who lives under the table is the one who remembered the grapes. Black charcoal, only yellow and green. Good for another year or another brand.
+3. **Eleven.** Each grape paints a month, and she only had eleven. Paint on bare paper.
+4. **One Pack Is Enough.** She orders 144 grapes and gets 144 boyfriends. Ink and watercolour.
 
-Look: dry gouache with visible brush marks and grain. Deep blues and dusty pinks. Yellow belongs only to Blinkit, green only to the grapes. No black outlines, no rows of little windows.
+**Dropped:** the sea as a tablecloth, the lonely rider, the walking table, the strict grandma, the clock tower, the record player, matchbox labels.
 
-The full concept is in brief.md, waiting for Shubh's yes.
+Look: flat, inky gouache. Two test paintings of the old tower scene settled it. The first was soft and cosy and looked like AI. The second, flat with few tones, looked much closer to a real picture book.
+
+**Seasons walk:** *Notting Hill* does a well-known one. Two quick searches found no film that uses the 12 grapes this way, which isn't proof.

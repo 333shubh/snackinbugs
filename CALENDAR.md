@@ -8,7 +8,7 @@ Times are India time. Slots A (6:30 pm) and B (9:00 pm) alternate by week so we 
 
 | Date | Slot | Series | Starting idea | Format | Why now |
 |---|---|---|---|---|---|
-| Thu 31 Dec | 6:30 pm | Not Sponsored | Everyone's under the sea: Blinkit delivers the 12 grapes | Reel | New Year's Eve |
+| Wed 30 Dec | 6:30 pm | Not Sponsored | [Next Year, Delivered](posts/001-12-grapes/): 12 grapes, 12 months, one frozen second (Blinkit) | Reel | A day before New Year's Eve, so it has time to spread |
 | Sun 3 Jan | 6:30 pm | No Brief | How the New Year piece was made | Split-screen reel | Follows the first post |
 | Thu 7 Jan | 9:00 pm | Small Fixes | Resolutions that shrink when you miss a day | Reel | "Quitter's Day" is the 8th |
 | Sun 10 Jan | 9:00 pm | Small Fixes | The thinking behind it | Carousel | Follows Thursday |

@@ -1,82 +1,94 @@
-# 001 Everyone's under the sea
+# 001 Next Year, Delivered
 
-**Series:** Not Sponsored 1 | **Brand:** Blinkit (unofficial concept) | **Format:** reel, 18 seconds, 9:16
+**Series:** Not Sponsored 1 | **Brand:** Blinkit (unofficial concept) | **Format:** reel, about 20 seconds, 9:16
 
-**Status:** concept written 27 Dec 2026, waiting for Shubh's yes. Nothing is painted yet.
+**Status:** current direction, written 27 Dec 2026. No final artwork yet. The July frame comes first.
 
 ## The idea
 
-It's 11:58 pm on New Year's Eve and Mumbai is empty. A Blinkit rider lifts the edge of the sea and finds the whole city underneath, waiting for its grapes.
+Each grape is one month of your year. She eats all 12 in the last second before midnight, and walks through her whole next year before it starts.
 
-- **The obvious way to show this:** people filming themselves under a table, or cute grapes with faces.
-- **Our way:** the sea is the tablecloth. The delivery is completely ordinary, and everything around it is absurd.
-- **Who would someone send this to, and why:** the friend who eats 12 grapes under a table every year. The last frame is all of us at midnight.
+- **The obvious way to show this:** people under a table, or a rider racing the clock.
+- **Our way:** the grapes stop time. The other side of the tablecloth opens onto a frozen city.
+- **Who would someone send this to, and why:** a friend, with "which month is yours?"
+- **Why Blinkit matters:** she forgot the grapes, they bring them, and she carries the bag through the whole year. It also delivers the last laugh.
 - **Why now:** New Year's Eve, and grape orders jump in the last hours of the year.
 
 ## The look
 
-- **Style, and the reason for it:** thick, dry gouache with visible brush marks and grain, like the brand films in research.md. A painted world lets the sea turn into cloth without looking like a glitch.
-- **The city:** South Mumbai as a dream. Curved Art Deco buildings, arches, palms, the bend of street lights along Marine Drive. Inspired by real buildings, not copies.
-- **Palette:** deep blue sea and sky, dusty pink and cream buildings, plum and burgundy clothes.
-- **Colour rule:** yellow is only for Blinkit. Green is only for the grapes. No yellow taxis, no green clothes. Palm trees are dark blue.
-- **Line and texture:** shapes made with paint, no black outlines. Paper grain over everything.
-- **Skip:** tangled wires, traffic, run-down buildings, postcard landmarks, rows of little windows.
-- **Where the character hides:** at the back of the crowd in shot 3, already chewing.
+- **Style:** flat, inky gouache like a mid-century European picture book. Two or three tones per object, chalky paint, dry brush edges, big quiet areas. No outlines, no soft glow, no cosy orange light.
+- **The place:** South Mumbai as a dream. A grand Art Deco flat, then the curve of Marine Drive, rounded buildings, dark blue palms.
+- **Palette:** navy, ultramarine, dusty rose, cream, plum.
+- **Colour rule:** yellow is only for the Blinkit rider and app. Green is only for the grapes and the "it" in the Blinkit logo. The bag is brown. Champagne is pink.
+- **Skip:** fireworks, year numbers, run-down buildings, rows of little windows.
 
 ## The shots
 
 | Time | What we see | What we hear |
 |---|---|---|
-| 0-2.5 s | Marine Drive, glowing and empty. A small yellow scooter stops at the sea wall. Text: "11:58 pm, 31 december. where is everyone?" | Sea, a scooter engine that cuts out |
-| 2.5-5 s | The rider checks the address, looks around, shrugs, and lifts the edge of the sea like a bedsheet. The foam is its lace trim | Phone tap, heavy cloth |
-| 5-7.5 s | Underneath: the city in party clothes, squeezed between giant table legs. Everyone freezes and stares at the rider. Hold it | Sudden quiet. One tiny cough |
-| 7.5-9.5 s | The rider holds out the bag like any other delivery. Grapes pass from hand to hand | Paper bag, small thank-yous |
-| 9.5-15.5 s | Bells. We slide past nine faces, one grape on every bell. Each person's cheeks are fuller than the last | 12 clock bells, getting faster, with a bite on each |
-| 15.5-18 s | Bell 12. Everyone together, cheeks full, the rider too. Subtitle: "hmpfy nyoo yeeer." The sea drops, and the end line appears on it | Silence, one big mumble, cloth falling |
+| 0-2.5 s | Under a table, party shoes all around. She turns her bowl upside down. Empty. Text: "12 grapes. 12 months. she forgot the grapes." | Party, muffled |
+| 2.5-5 s | She orders on Blinkit. The tablecloth lifts, and the rider hands in the bag with a thumbs-up | Tap, paper bag |
+| 5-6.5 s | First bite. The party freezes: champagne in mid-air, a couple a breath from kissing | One crunch. Silence |
+| 6.5-8 s | She crawls out of the other side of the cloth, bag in hand. She's on Marine Drive, and all of Mumbai is standing still | Bare footsteps |
+| 8-9.5 s | **March:** pink colour powder hangs in the air. She walks through it | Crunch |
+| 9.5-11.5 s | **July:** she parts the frozen rain like a bead curtain, under a giant wave standing over the road | Crunch, glass beads |
+| 11.5-13 s | **September:** she holds up the keys to her first flat | Crunch, keys |
+| 13-14.5 s | **November:** a stray cat starts following her | Crunch, small meow |
+| 14.5-16.5 s | Back under the cloth. Last grape. The champagne lands, the couple kisses | Crunch, then the whole party at once |
+| 16.5-19 s | She climbs out with wet hair, pink powder on her cheek, keys in hand. Everyone stares. The cat pops its head out of the Blinkit bag. Subtitle: "hmpfy nyoo yeeer." | Silence, one mumble |
+| 19-20.5 s | End line, with the bag and the cat | Purring |
 
-**End line:** "for the last minute of the year." Blinkit calls itself "India's last minute app".
+Quick bites between the four big months cover the other eight.
 
-**Loop:** the sea settles and Marine Drive is empty again, so it runs straight into the first shot.
+**End line:** "next year, delivered."
 
-**Cover:** the rider holding up the edge of the sea, with all the faces looking out.
+**Cover:** July. She parts the frozen rain on Marine Drive, Blinkit bag in hand.
 
-## The people under the sea
+## The people
 
-All adults, on purpose. Grapes eaten fast are a choking risk for small children.
+- **Her:** mid-twenties. Plum evening dress at the party. Each month changes her outfit, never her face, hair shape or walk. Curious and calm, not amazed.
+- **The rider:** an adult, dressed like the real ones. Ordinary and friendly, never rushing.
+- **The cat:** grey, scruffy, unimpressed.
+- **The couple and the guests.** One painting.
 
-1. **Socialite, 60:** dusty pink silk saree, back straight, places each grape like she's at a tasting.
-2. **Architect, 38:** navy suit, cross-legged, has lined up all 12 grapes with equal spacing.
-3. **Student, 20:** big silver party jacket, eating two at a time.
-4. **Retired gentleman, 72:** grey waistcoat, glasses slipping, tiny dignified bites.
-5. **Fashion designer, 31:** black sculptural dress, head thrown back for every grape.
-6. **Young mother, 34:** burgundy jumpsuit, clutch in one hand, speeding up with the other.
-7. **Jazz pianist, 49:** midnight blue suit, long fingers, very elegant about it.
-8. **Office intern, 23:** cream shirt, loose tie, counting on fingers and losing count.
-9. **Grandmother, 81:** plum brocade, pearl earrings, completely calm. Biggest cheeks of all.
+Her wishes are her own: an adventure, a home, a cat. No boyfriend appears by magic.
 
-**Hidden details:** an Irani cafe tea glass, an old bus ticket used as a bookmark, a folded newspaper, a patch of patterned floor tile, and a wristwatch with a clock tower on it.
+## Blinkit details, matched to real photos
+
+- **Bag:** brown kraft paper, flat paper handle, "blinkit" in black with a green "it", "India's Last Minute App" underneath, a strip of small line drawings of groceries along the bottom.
+- **Rider:** yellow long-sleeve top with a half zip, a thin white stripe across the chest, "blinkit" running down one side in black and green. Black helmet with a clear visor, big square yellow delivery backpack.
+- **Leave off:** "Delivery in minutes" on the shirt, and any "10 minutes". Blinkit dropped that claim in January 2026: https://www.thenewsminute.com/news/blinkit-drops-10-minute-delivery-offer-other-platforms-to-follow-suit
+- The logo and the bag print are placed by hand, never generated.
+
+## Why we can finish it
+
+The frozen city is a set of still paintings with a slow camera move. Real animation is only needed for her walk, the things she touches, the cat, and the party coming back to life.
+
+## Care
+
+- Never claim it's hand-drawn. The caption says it was made with AI tools.
+- *Notting Hill* has a famous walk through the seasons. Ours has to win on the frozen city and the bites.
+- She walks on the pavement, never in front of traffic.
 
 ## How we keep it from looking like AI
 
-1. **Faces and clothes changing between shots.** Paint each person once as a reference, then build every frame from that.
-2. **Grapes multiplying.** Grapes are separate cut-out pieces, moved by hand, never generated in motion.
-3. **Buildings and sea melting.** The city is one fixed painting. Only the cloth, the rider and the people move, at about 12 frames a second.
-
-All lettering and the Blinkit bag are set properly, never generated.
+1. **Her face changing between outfits.** This is the biggest risk. Paint her once as a reference and build every outfit on that.
+2. **Rain and powder turning to mush.** Paint them as separate layers and place them by hand.
+3. **Grapes multiplying.** They're separate pieces, moved by hand.
 
 ## Order of work
 
-1. The cover frame. If it doesn't look like an artist painted it, change the style before going further.
-2. Nine character sheets and the rider.
-3. The empty Marine Drive painting.
+1. The July frame. If it doesn't look like an artist painted it, change the style first.
+2. Her, the rider and the cat as references.
+3. The other paintings.
 4. Rough timing with sound and still frames.
 5. Animation, sound, text, export.
 
-**If time runs out:** cut the nine faces to five. If the cover frame isn't good enough by the 29th, skip the date rather than post something weak.
+**If time runs out:** cut September. Keep the first bite, July, and the cat in the bag.
 
 ## Made from this idea
 
 - [ ] Main reel
-- [ ] Carousel: the nine portraits, cheeks full
+- [ ] Carousel: the months of her year, "which one is yours?"
 - [ ] Making-of or split screen
 - [ ] Stories
