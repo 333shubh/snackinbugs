@@ -1,4 +1,4 @@
-# snackinbugs
+# snackinbugs - Shubh
 
 Familiar things, remade so they move or you can play with them.
 
